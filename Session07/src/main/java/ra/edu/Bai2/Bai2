@@ -1,0 +1,4 @@
+DRY (Don't Repeat Yourself) – Đừng lặp lại chính mình.
+
+
+Dễ gây sai sót, dẫn đến dữ liệu không đồng nhất và tốn thời gian kiểm thử lại toàn bộ hệ thống.
